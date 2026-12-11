@@ -1,4 +1,4 @@
-# Knowledge Brain — System Architecture, Implemented Features & Storage Data Mapping
+# GyaanSagar — System Architecture, Implemented Features & Storage Data Mapping
 
 **File Name:** `KNOWLEDGE_BRAIN_FEATURES_AND_STORAGE.md`  
 **Version:** 0.3.0  
