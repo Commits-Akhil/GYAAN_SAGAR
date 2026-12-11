@@ -1,4 +1,4 @@
-# Knowledge Brain (B.R.A.I.N)
+# GyaanSagar
 
 > **Persistent, verifiable memory layer for AI agents enabling zero-transcript cross-agent handover, deterministic storage routing, structured bug tracking, and verified forgetting.**
 
@@ -6,7 +6,7 @@
 
 ## 1. System Overview
 
-Knowledge Brain decouples agent state from ephemeral LLM chat transcripts. Instead of feeding agents ever-growing conversation logs that degrade context windows, Knowledge Brain provides an authoritative memory store that decides:
+GyaanSagar decouples agent state from ephemeral LLM chat transcripts. Instead of feeding agents ever-growing conversation logs that degrade context windows, Knowledge Brain provides an authoritative memory store that decides:
 - **What to remember**: Strict extraction schemas for facts, decisions, preferences, tasks, and experiences.
 - **Where to store it**: Deterministic routing to PostgreSQL (canonical truth), pgvector (semantic search), Redis (temporary working context with TTL), and Neo4j (relationship graph).
 - **How to retrieve it**: Relevance-gated composite scoring (recency, trust, epistemic state) with token budgeting and abstention on weak evidence.
@@ -46,7 +46,7 @@ Knowledge Brain decouples agent state from ephemeral LLM chat transcripts. Inste
 
 ## 3. FastMCP Tool Interface
 
-Knowledge Brain exposes 12 FastMCP tools and 1 workflow prompt:
+GyaanSagar exposes 12 FastMCP tools and 1 workflow prompt:
 
 | Tool Name | Parameters | Purpose |
 | :--- | :--- | :--- |
